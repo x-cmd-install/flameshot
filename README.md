@@ -14,7 +14,7 @@ x install flameshot
 
 ## Code insight
 
-Total: **187,508** lines of code across **389** files in the top 5 languages.
+Total: **187,510** lines of code across **389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.0.0` (2026-11-07)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-11-30
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 31,768 · **Forks**: 2,149 · **Open issues**: 3,215 · **Contributors**: 363
+- **Stars**: 31,779 · **Forks**: 2,152 · **Open issues**: 3,215 · **Contributors**: 365
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1184 · **Open PRs**: 89 · **Closed issues**: 2543 · **Open issues**: 672 · **Commits**: 2400
+- **Releases**: 37 · **Merged PRs**: 1186 · **Open PRs**: 87 · **Closed issues**: 2543 · **Open issues**: 672 · **Commits**: 2402
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 7 | 23 | 5 | 11 | 6 |
-| last60d | 2026-10-01 | 1 | 23 | 33 | 12 | 17 | 27 |
-| 90d | 2026-09-01 | 2 | 36 | 43 | 23 | 27 | 36 |
-| last180d | 2026-06-03 | 3 | 93 | 58 | 85 | 70 | 93 |
-| 360d | 2025-12-05 | 5 | 168 | 67 | 197 | 108 | 167 |
-| last720d | 2024-12-10 | 12 | 340 | 71 | 506 | 179 | 446 |
+| 30d | 2026-11-01 | 1 | 9 | 21 | 5 | 11 | 8 |
+| last60d | 2026-10-02 | 1 | 20 | 30 | 12 | 16 | 29 |
+| 90d | 2026-09-02 | 2 | 38 | 41 | 21 | 25 | 38 |
+| last180d | 2026-06-04 | 3 | 95 | 56 | 85 | 70 | 95 |
+| 360d | 2025-12-06 | 5 | 169 | 65 | 196 | 108 | 169 |
+| last720d | 2024-12-11 | 12 | 342 | 69 | 506 | 179 | 448 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:07:23Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:29:35Z._
