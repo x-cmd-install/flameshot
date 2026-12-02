@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.0.0` (2026-11-07)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 31,779 · **Forks**: 2,152 · **Open issues**: 3,215 · **Contributors**: 365
+- **Stars**: 31,792 · **Forks**: 2,153 · **Open issues**: 3,215 · **Contributors**: 366
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1186 · **Open PRs**: 87 · **Closed issues**: 2543 · **Open issues**: 672 · **Commits**: 2402
+- **Releases**: 37 · **Merged PRs**: 1187 · **Open PRs**: 86 · **Closed issues**: 2545 · **Open issues**: 670 · **Commits**: 2403
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 9 | 21 | 5 | 11 | 8 |
-| last60d | 2026-10-02 | 1 | 20 | 30 | 12 | 16 | 29 |
-| 90d | 2026-09-02 | 2 | 38 | 41 | 21 | 25 | 38 |
-| last180d | 2026-06-04 | 3 | 95 | 56 | 85 | 70 | 95 |
-| 360d | 2025-12-06 | 5 | 169 | 65 | 196 | 108 | 169 |
-| last720d | 2024-12-11 | 12 | 342 | 69 | 506 | 179 | 448 |
+| 30d | 2026-11-02 | 1 | 9 | 20 | 5 | 11 | 9 |
+| last60d | 2026-10-03 | 1 | 21 | 29 | 12 | 16 | 30 |
+| 90d | 2026-09-03 | 2 | 37 | 40 | 20 | 25 | 39 |
+| last180d | 2026-06-05 | 3 | 96 | 55 | 85 | 69 | 96 |
+| 360d | 2025-12-07 | 5 | 170 | 64 | 195 | 108 | 170 |
+| last720d | 2024-12-12 | 12 | 343 | 68 | 507 | 178 | 449 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:29:35Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:23:14Z._
