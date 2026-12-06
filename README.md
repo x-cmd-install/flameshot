@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.0.0` (2026-11-07)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-05
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 31,806 · **Forks**: 2,155 · **Open issues**: 3,217 · **Contributors**: 366
+- **Stars**: 31,811 · **Forks**: 2,159 · **Open issues**: 3,217 · **Contributors**: 367
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1187 · **Open PRs**: 90 · **Closed issues**: 2549 · **Open issues**: 668 · **Commits**: 2403
+- **Releases**: 37 · **Merged PRs**: 1188 · **Open PRs**: 92 · **Closed issues**: 2549 · **Open issues**: 668 · **Commits**: 2404
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 9 | 23 | 6 | 9 | 9 |
-| last60d | 2026-10-06 | 1 | 21 | 33 | 13 | 15 | 30 |
-| 90d | 2026-09-06 | 2 | 35 | 44 | 21 | 24 | 39 |
-| last180d | 2026-06-08 | 3 | 95 | 59 | 87 | 67 | 96 |
-| 360d | 2025-12-10 | 5 | 170 | 68 | 193 | 107 | 170 |
-| last720d | 2024-12-15 | 12 | 343 | 72 | 509 | 177 | 449 |
+| 30d | 2026-11-06 | 1 | 9 | 23 | 6 | 9 | 0 |
+| last60d | 2026-10-07 | 1 | 22 | 35 | 13 | 15 | 0 |
+| 90d | 2026-09-07 | 2 | 35 | 46 | 20 | 24 | 0 |
+| last180d | 2026-06-09 | 3 | 94 | 61 | 86 | 67 | 0 |
+| 360d | 2025-12-11 | 5 | 171 | 70 | 193 | 107 | 0 |
+| last720d | 2024-12-16 | 12 | 344 | 74 | 509 | 177 | 450 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:12:15Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:02:04Z._
