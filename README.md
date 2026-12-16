@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.0.0` (2026-11-07)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-16
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 31,915 · **Forks**: 2,178 · **Open issues**: 3,224 · **Contributors**: 369
+- **Stars**: 31,920 · **Forks**: 2,179 · **Open issues**: 3,225 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1191 · **Open PRs**: 97 · **Closed issues**: 2552 · **Open issues**: 672 · **Commits**: 2407
+- **Releases**: 37 · **Merged PRs**: 1192 · **Open PRs**: 96 · **Closed issues**: 2552 · **Open issues**: 673 · **Commits**: 2408
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 7 | 20 | 5 | 10 | 8 |
-| last60d | 2026-10-16 | 1 | 21 | 37 | 12 | 19 | 26 |
-| 90d | 2026-09-16 | 2 | 33 | 51 | 18 | 26 | 36 |
-| last180d | 2026-06-18 | 3 | 89 | 66 | 74 | 70 | 93 |
-| 360d | 2025-12-20 | 5 | 171 | 75 | 188 | 112 | 171 |
-| last720d | 2024-12-25 | 12 | 347 | 79 | 510 | 181 | 453 |
+| 30d | 2026-11-16 | 0 | 8 | 19 | 5 | 10 | 9 |
+| last60d | 2026-10-17 | 1 | 21 | 36 | 11 | 20 | 27 |
+| 90d | 2026-09-17 | 2 | 33 | 49 | 18 | 27 | 37 |
+| last180d | 2026-06-19 | 3 | 87 | 64 | 71 | 67 | 94 |
+| 360d | 2025-12-21 | 5 | 172 | 74 | 187 | 113 | 172 |
+| last720d | 2024-12-26 | 12 | 348 | 78 | 510 | 182 | 454 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:51:07Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:58:10Z._
