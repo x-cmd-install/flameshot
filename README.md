@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,920 · **Forks**: 2,179 · **Open issues**: 3,225 · **Contributors**: 369
+- **Stars**: 31,922 · **Forks**: 2,179 · **Open issues**: 3,227 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1192 · **Open PRs**: 96 · **Closed issues**: 2552 · **Open issues**: 673 · **Commits**: 2408
+- **Releases**: 37 · **Merged PRs**: 1192 · **Open PRs**: 96 · **Closed issues**: 2552 · **Open issues**: 675 · **Commits**: 2408
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 8 | 19 | 5 | 10 | 9 |
-| last60d | 2026-10-17 | 1 | 21 | 36 | 11 | 20 | 27 |
-| 90d | 2026-09-17 | 2 | 33 | 49 | 18 | 27 | 37 |
-| last180d | 2026-06-19 | 3 | 87 | 64 | 71 | 67 | 94 |
-| 360d | 2025-12-21 | 5 | 172 | 74 | 187 | 113 | 172 |
-| last720d | 2024-12-26 | 12 | 348 | 78 | 510 | 182 | 454 |
+| 30d | 2026-11-17 | 0 | 7 | 19 | 5 | 12 | 9 |
+| last60d | 2026-10-18 | 1 | 21 | 35 | 11 | 21 | 27 |
+| 90d | 2026-09-18 | 2 | 33 | 49 | 18 | 29 | 37 |
+| last180d | 2026-06-20 | 2 | 87 | 64 | 71 | 69 | 94 |
+| 360d | 2025-12-22 | 5 | 171 | 74 | 186 | 115 | 172 |
+| last720d | 2024-12-27 | 12 | 348 | 78 | 510 | 184 | 454 |
 
 ## Release assets
 
@@ -77,8 +77,8 @@ Lowest-scoring checks:
 | [Flameshot-15.0.0-win64.msi.sha256sum](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi.sha256sum) | 93 B | `native/win/x64` |
 | [flameshot-15.0.0-win64.zip](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip) | 53.1 MiB | `native/win/x64` |
 | [flameshot-15.0.0-win64.zip.sha256sum](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip.sha256sum) | 93 B | `native/win/x64` |
-| [flameshot-v15.0.0+git0.f4f2e4e-artifact-appimage-x86_64.zip](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-appimage-x86_64.zip) | 55.0 MiB | `other` |
-| [flameshot-v15.0.0+git0.f4f2e4e-artifact-appimage-x86_64.zip.sha256sum](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-appimage-x86_64.zip.sha256sum) | 126 B | `other` |
+| [Flameshot-15.0.0.x86_64.AppImage](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0.x86_64.AppImage) | 55.6 MiB | `other` |
+| [Flameshot-15.0.0.x86_64.AppImage.sha256sum](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0.x86_64.AppImage.sha256sum) | 99 B | `other` |
 | [flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-amd64.zip](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-amd64.zip) | 849.5 KiB | `other` |
 | [flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-amd64.zip.sha256sum](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-amd64.zip.sha256sum) | 126 B | `other` |
 | [flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-arm64.zip](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-arm64.zip) | 791.9 KiB | `other` |
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:58:10Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:50:13Z._
