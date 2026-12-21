@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,952 · **Forks**: 2,187 · **Open issues**: 3,228 · **Contributors**: 369
+- **Stars**: 31,952 · **Forks**: 2,189 · **Open issues**: 3,228 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1193 · **Open PRs**: 98 · **Closed issues**: 2555 · **Open issues**: 673 · **Commits**: 2409
+- **Releases**: 37 · **Merged PRs**: 1193 · **Open PRs**: 101 · **Closed issues**: 2555 · **Open issues**: 673 · **Commits**: 2409
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 8 | 21 | 7 | 10 | 10 |
-| last60d | 2026-10-21 | 1 | 20 | 36 | 13 | 19 | 28 |
-| 90d | 2026-09-21 | 1 | 32 | 50 | 20 | 25 | 38 |
-| last180d | 2026-06-23 | 2 | 86 | 66 | 71 | 65 | 95 |
-| 360d | 2025-12-25 | 5 | 171 | 76 | 188 | 113 | 173 |
-| last720d | 2024-12-30 | 12 | 349 | 80 | 511 | 181 | 455 |
+| 30d | 2026-11-21 | 0 | 7 | 23 | 7 | 9 | 9 |
+| last60d | 2026-10-22 | 1 | 20 | 38 | 13 | 19 | 20 |
+| 90d | 2026-09-22 | 1 | 32 | 53 | 20 | 24 | 38 |
+| last180d | 2026-06-24 | 2 | 85 | 69 | 71 | 65 | 93 |
+| 360d | 2025-12-26 | 5 | 171 | 79 | 188 | 113 | 173 |
+| last720d | 2024-12-31 | 12 | 349 | 83 | 510 | 181 | 455 |
 
 ## Release assets
 
@@ -102,24 +102,6 @@ Lowest-scoring checks:
 | [flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip) | 750.3 KiB | `other` |
 | [flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip.sha256sum](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip.sha256sum) | 129 B | `other` |
 
-## Distribution status
-
-Reported by **157** distros on [repology.org](https://repology.org/project/flameshot). **35** are ✅ on the latest upstream release, **111** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `14.0.0` | ⚠️ outdated |
-| Debian 14 | `14.0.0` | ⚠️ outdated |
-| Debian 13 | `12.1.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `13.3.0+git20251204` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `12.1.0` | ⚠️ outdated |
-| Arch | `15.0.0` | ✅ latest |
-| Fedora rawhide | `14.0.0` | ⚠️ outdated |
-| Nix unstable | `15.0.0` | ✅ latest |
-| Void | `15.0.0` | ✅ latest |
-| Alpine edge | `15.0.0` | ✅ latest |
-| openSUSE Tumbleweed | `15.0.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `flameshot` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -129,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:20:58Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:28Z._
