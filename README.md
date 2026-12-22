@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 31,952 · **Forks**: 2,189 · **Open issues**: 3,228 · **Contributors**: 369
+- **Stars**: 31,987 · **Forks**: 2,193 · **Open issues**: 3,229 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1193 · **Open PRs**: 101 · **Closed issues**: 2555 · **Open issues**: 673 · **Commits**: 2409
+- **Releases**: 37 · **Merged PRs**: 1193 · **Open PRs**: 102 · **Closed issues**: 2555 · **Open issues**: 674 · **Commits**: 2409
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 7 | 23 | 7 | 9 | 9 |
-| last60d | 2026-10-22 | 1 | 20 | 38 | 13 | 19 | 20 |
-| 90d | 2026-09-22 | 1 | 32 | 53 | 20 | 24 | 38 |
-| last180d | 2026-06-24 | 2 | 85 | 69 | 71 | 65 | 93 |
-| 360d | 2025-12-26 | 5 | 171 | 79 | 188 | 113 | 173 |
-| last720d | 2024-12-31 | 12 | 349 | 83 | 510 | 181 | 455 |
+| 30d | 2026-11-22 | 0 | 7 | 24 | 7 | 10 | 9 |
+| last60d | 2026-10-23 | 1 | 20 | 39 | 12 | 20 | 20 |
+| 90d | 2026-09-23 | 1 | 32 | 53 | 20 | 25 | 38 |
+| last180d | 2026-06-25 | 2 | 83 | 70 | 70 | 65 | 93 |
+| 360d | 2025-12-27 | 5 | 171 | 80 | 187 | 113 | 173 |
+| last720d | 2025-01-01 | 12 | 349 | 84 | 509 | 182 | 455 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:28Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:42Z._
