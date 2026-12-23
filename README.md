@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.0.0` (2026-11-07)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-22
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 31,987 · **Forks**: 2,193 · **Open issues**: 3,229 · **Contributors**: 369
+- **Stars**: 31,995 · **Forks**: 2,197 · **Open issues**: 3,229 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1193 · **Open PRs**: 102 · **Closed issues**: 2555 · **Open issues**: 674 · **Commits**: 2409
+- **Releases**: 37 · **Merged PRs**: 1194 · **Open PRs**: 102 · **Closed issues**: 2556 · **Open issues**: 673 · **Commits**: 2410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 7 | 24 | 7 | 10 | 9 |
-| last60d | 2026-10-23 | 1 | 20 | 39 | 12 | 20 | 20 |
-| 90d | 2026-09-23 | 1 | 32 | 53 | 20 | 25 | 38 |
-| last180d | 2026-06-25 | 2 | 83 | 70 | 70 | 65 | 93 |
-| 360d | 2025-12-27 | 5 | 171 | 80 | 187 | 113 | 173 |
-| last720d | 2025-01-01 | 12 | 349 | 84 | 509 | 182 | 455 |
+| 30d | 2026-11-23 | 0 | 8 | 23 | 8 | 9 | 10 |
+| last60d | 2026-10-24 | 1 | 20 | 39 | 13 | 19 | 21 |
+| 90d | 2026-09-24 | 1 | 33 | 53 | 21 | 24 | 39 |
+| last180d | 2026-06-26 | 2 | 84 | 70 | 70 | 64 | 94 |
+| 360d | 2025-12-28 | 5 | 172 | 80 | 188 | 112 | 174 |
+| last720d | 2025-01-02 | 12 | 350 | 84 | 509 | 181 | 456 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:42Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:18:33Z._
