@@ -14,11 +14,11 @@ x install flameshot
 
 ## Code insight
 
-Total: **187,533** lines of code across **389** files in the top 5 languages.
+Total: **187,534** lines of code across **389** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 164,400 | 0 | 0 | 50 |
+| TypeScript | 164,401 | 0 | 0 | 50 |
 | Cpp | 16,605 | 1,260 | 2,464 | 113 |
 | CHeader | 3,653 | 459 | 1,021 | 112 |
 | CMake | 1,021 | 79 | 161 | 15 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v15.0.0` (2026-11-07)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 31,999 · **Forks**: 2,201 · **Open issues**: 3,230 · **Contributors**: 369
+- **Stars**: 32,006 · **Forks**: 2,202 · **Open issues**: 3,232 · **Contributors**: 369
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 1195 · **Open PRs**: 104 · **Closed issues**: 2556 · **Open issues**: 674 · **Commits**: 2411
+- **Releases**: 37 · **Merged PRs**: 1196 · **Open PRs**: 103 · **Closed issues**: 2559 · **Open issues**: 673 · **Commits**: 2412
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 9 | 24 | 7 | 10 | 11 |
-| last60d | 2026-10-25 | 1 | 21 | 41 | 12 | 19 | 22 |
-| 90d | 2026-09-25 | 1 | 34 | 54 | 21 | 25 | 40 |
-| last180d | 2026-06-27 | 2 | 85 | 72 | 70 | 65 | 95 |
-| 360d | 2025-12-29 | 5 | 173 | 82 | 188 | 112 | 175 |
-| last720d | 2025-01-03 | 12 | 351 | 86 | 509 | 182 | 457 |
+| 30d | 2026-11-25 | 0 | 10 | 23 | 7 | 11 | 12 |
+| last60d | 2026-10-26 | 1 | 21 | 41 | 13 | 20 | 23 |
+| 90d | 2026-09-26 | 1 | 35 | 52 | 22 | 26 | 41 |
+| last180d | 2026-06-28 | 2 | 86 | 71 | 70 | 65 | 96 |
+| 360d | 2025-12-30 | 5 | 174 | 81 | 188 | 113 | 176 |
+| last720d | 2025-01-04 | 12 | 352 | 85 | 510 | 183 | 458 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for flameshot lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:28:14Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:32:08Z._
