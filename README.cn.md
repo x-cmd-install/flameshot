@@ -26,7 +26,7 @@ x install flameshot
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.3 / 10**
+总评分: **5.2 / 10**
 
 评分最低的几项:
 
@@ -48,22 +48,22 @@ x install flameshot
 
 ## 流行度
 
-- **Star**: 32,033 · **Fork**: 2,207 · **开放 issue**: 3,234 · **贡献者**: 369
+- **Star**: 32,042 · **Fork**: 2,214 · **开放 issue**: 3,234 · **贡献者**: 369
 
 ## 累计统计
 
-- **发布数**: 37 · **已合并 PR**: 1202 · **开放 PR**: 105 · **已关闭 issue**: 2559 · **开放 issue**: 675 · **提交数**: 2436
+- **发布数**: 37 · **已合并 PR**: 1202 · **开放 PR**: 108 · **已关闭 issue**: 2561 · **开放 issue**: 673 · **提交数**: 2436
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 13 | 22 | 7 | 11 | 14 |
-| last60d | 2026-10-30 | 1 | 25 | 41 | 13 | 21 | 23 |
-| 90d | 2026-09-30 | 1 | 40 | 52 | 21 | 28 | 44 |
-| last180d | 2026-07-02 | 2 | 89 | 71 | 66 | 63 | 106 |
-| 360d | 2026-01-03 | 5 | 180 | 83 | 186 | 113 | 198 |
-| last720d | 2025-01-08 | 12 | 358 | 87 | 508 | 185 | 482 |
+| 30d | 2026-11-30 | 0 | 13 | 25 | 7 | 11 | 14 |
+| last60d | 2026-10-31 | 1 | 24 | 44 | 14 | 20 | 23 |
+| 90d | 2026-10-01 | 1 | 40 | 55 | 22 | 26 | 44 |
+| last180d | 2026-07-03 | 2 | 89 | 74 | 67 | 62 | 106 |
+| 360d | 2026-01-04 | 5 | 180 | 86 | 187 | 112 | 198 |
+| last720d | 2025-01-09 | 12 | 358 | 90 | 508 | 184 | 482 |
 
 ## Release 资产
 
@@ -102,24 +102,6 @@ x install flameshot
 | [flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip) | 750.3 KiB | `other` |
 | [flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip.sha256sum](https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip.sha256sum) | 129 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/flameshot) 上共有 **157** 个发行版报告此项目。**34** 个 ✅ 已是最新上游版本，**111** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `14.0.0` | ⚠️ outdated |
-| Debian 14 | `14.0.0` | ⚠️ outdated |
-| Debian 13 | `12.1.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `13.3.0+git20251204` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `12.1.0` | ⚠️ outdated |
-| Arch | `15.0.0` | ✅ latest |
-| Fedora rawhide | `14.0.0` | ⚠️ outdated |
-| Nix unstable | `15.0.0` | ✅ latest |
-| Void | `15.0.0` | ✅ latest |
-| Alpine edge | `15.0.0` | ✅ latest |
-| openSUSE Tumbleweed | `15.0.0` | ✅ latest |
-
 ## 改进这些数据
 
 flameshot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `flameshot` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -129,4 +111,4 @@ flameshot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:27:32Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:53:17Z._
